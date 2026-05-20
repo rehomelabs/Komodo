@@ -56,12 +56,12 @@ services:
     networks:
       - frontend
       - default
-    labels:
-      - traefik.enable=true
-      - traefik.http.routers.synapse.tls=true
-      - traefik.http.routers.synapse.tls.certresolver=cloudflare
-      - traefik.http.routers.synapse.entrypoints=websecure
-      - traefik.http.routers.synapse.rule=Host(`komodo.rehomelabs.com`)
+#    labels: ## Uncomment if you plan to use Traefik
+#      - traefik.enable=true
+#      - traefik.http.routers.synapse.tls=true
+#      - traefik.http.routers.synapse.tls.certresolver=cloudflare
+#      - traefik.http.routers.synapse.entrypoints=websecure
+#      - traefik.http.routers.synapse.rule=Host(`komodo.yourdomain.com`)
 
     volumes:
       ## Attach the Core / Periphery communication keys
