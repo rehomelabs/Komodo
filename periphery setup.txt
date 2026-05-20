@@ -1,0 +1,5 @@
+curl -sSL https://raw.githubusercontent.com/moghtech/komodo/main/scripts/setup-periphery.py \
+  | python3 - \
+  --core-address="enter_your_komodo_address.com" \
+  --connect-as="$(hostname)" \
+  --onboarding-key="your_onboarding_key"
